@@ -13,15 +13,15 @@
   <a href="docs/guide.md">看图上手</a> ·
   <a href="docs/guide.md#api">添加第三方模型</a> ·
   <a href="docs/guide.md#context">上下文预设</a> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/issues/new/choose">提问与反馈</a> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new/choose">提问与反馈</a> ·
   <a href="LICENSE">MIT 许可证</a> ·
   <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">免安装离线体验</a> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.3">v2.3.3 发布说明与校验值</a>
+  <strong><a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">免安装离线体验</a> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/tag/v2.3.3">v2.3.3 发布说明与校验值</a>
 </p>
 
 > **独立社区版 · 简体中文 · Windows x64**　当前通过 GitHub 手动安装，尚未在 Google Antigravity 市场上架。想先看看效果，可以下载离线体验包，解压后打开 `demo.html`，无需账号或密钥。
@@ -36,7 +36,7 @@
 ## 1. 怎么安装？
 
 1. 先打开一次 **Windows x64 版反重力**。确认支持 Sidecar 插件，模型菜单里能选「编排器 / Orchestrator」。
-2. [下载 Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip)，**完整解压**。打开 `orchestrator-router` 文件夹，双击 **`安装到反重力.cmd`**。
+2. [下载 Windows 安装包](https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip)，**完整解压**。打开 `orchestrator-router` 文件夹，双击 **`安装到反重力.cmd`**。
 3. 回到「插件 → 已安装 → 哈gemin 编排器」。如果还没显示，保存工作后重开反重力。
 
 **从旧版升级**　插件 ID 和配置目录保持不变。使用原版 v2.3.2 的用户可以直接安装新版，安装程序会先校验并备份旧版，保留已保存的方案。
@@ -83,7 +83,7 @@ Windows 包未签名。运行前请[核对 SHA-256 和安装范围](docs/guide.m
 
 ## 一起改进
 
-[使用求助](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml) · [分享模型实测](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml) · [提个建议](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml) · [已有问题](https://github.com/louieshadow1/orchestrator-router/issues)
+[使用求助](https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=01-help.yml) · [分享模型实测](https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=02-compatibility.yml) · [提个建议](https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=03-idea.yml) · [已有问题](https://github.com/louieshadow1/Hagemin-Orchestrator/issues)
 
 第一次接触 AI 也欢迎来提问。说说你在哪一步卡住、原本想完成什么就够了。**所有 Issue 都是公开的，请勿粘贴密钥、账号、登录链接、私人代码或完整日志。**
 

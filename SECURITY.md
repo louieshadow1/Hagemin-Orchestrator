@@ -24,7 +24,7 @@
 
 ## 想报告安全问题？
 
-请勿在公开 Issue 或拉取请求中描述可利用细节。先查看[仓库安全页](https://github.com/louieshadow1/orchestrator-router/security)。如果页面提供私密报告入口，请从那里联系维护者。没有入口时，可在公开区仅请求私密联系方式，等渠道确认后再提供已脱敏的说明。任何渠道都无需提供真实凭据。
+请勿在公开 Issue 或拉取请求中描述可利用细节。先查看[仓库安全页](https://github.com/louieshadow1/Hagemin-Orchestrator/security)。如果页面提供私密报告入口，请从那里联系维护者。没有入口时，可在公开区仅请求私密联系方式，等渠道确认后再提供已脱敏的说明。任何渠道都无需提供真实凭据。
 
 ## English
 
@@ -34,4 +34,4 @@ Native models can work without the optional gateway. External routes use a local
 
 Saving a profile preserves the current defaults. Applying it updates desktop routing and may affect shared model windows. CLI sync is off on a fresh installation. Undo attempts to restore the previous role and window settings. Manage credentials, billing and project files separately.
 
-For a security concern, use private reporting on the [Security page](https://github.com/louieshadow1/orchestrator-router/security) if available. Otherwise request a private contact without posting sensitive details. Never include real credentials.
+For a security concern, use private reporting on the [Security page](https://github.com/louieshadow1/Hagemin-Orchestrator/security) if available. Otherwise request a private contact without posting sensitive details. Never include real credentials.

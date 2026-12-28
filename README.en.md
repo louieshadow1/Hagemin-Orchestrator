@@ -12,15 +12,15 @@
 <p align="center">
   <a href="README.md">简体中文</a> ·
   <a href="docs/guide.md">Illustrated guide in Chinese</a> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml">Get help</a> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=01-help.yml">Get help</a> ·
   <a href="SECURITY.md#english">Privacy</a> ·
   <a href="LICENSE">MIT license</a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">Download for Windows x64</a></strong> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">Offline demo</a> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.3">v2.3.3 release notes and checksums</a>
+  <strong><a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">Download for Windows x64</a></strong> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">Offline demo</a> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/tag/v2.3.3">v2.3.3 release notes and checksums</a>
 </p>
 
 > **Community release with a Simplified Chinese interface.** Installation is manual. This plugin has not yet been listed in the Antigravity Marketplace. To try the workflow without a login or API key, extract the offline demo and open `demo.html`.
@@ -35,7 +35,7 @@ The **planner** breaks down a task and reviews the result. The **worker** edits 
 ## 1. Installation and requirements
 
 1. Open Antigravity desktop on Windows x64 at least once. Check for Sidecar support and Orchestrator access.
-2. Download the [Windows package](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip). This community build is unsigned. In PowerShell, run `Get-FileHash .\Hagemin-Orchestrator-2.3.3-win-x64.zip -Algorithm SHA256` in your download folder and compare it with [SHA256SUMS.txt](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/SHA256SUMS.txt).
+2. Download the [Windows package](https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip). This community build is unsigned. In PowerShell, run `Get-FileHash .\Hagemin-Orchestrator-2.3.3-win-x64.zip -Algorithm SHA256` in your download folder and compare it with [SHA256SUMS.txt](https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/SHA256SUMS.txt).
 3. Extract the entire archive. In `orchestrator-router`, double-click **`安装到反重力.cmd`**. Open **哈gemin 编排器** under installed plugins. Save your work and restart Antigravity if needed.
 
 Upgrading from v2.3.2? Run the same installer. It verifies and backs up the original installation. The plugin ID and profile paths stay the same.
@@ -77,7 +77,7 @@ Presets appear only for eligible combinations when both models support the respe
 
 Check the model menu in a new session. If models are missing, save and apply the catalog in Studio, then follow the plugin's desktop routing instructions. For external calls, inspect Studio activity for the same session and check which model handled each request, including fallbacks. A simple task may use only the planner.
 
-[Ask a question](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml) · [Share a compatibility result](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml) · [Suggest a change](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml)
+[Ask a question](https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=01-help.yml) · [Share a compatibility result](https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=02-compatibility.yml) · [Suggest a change](https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=03-idea.yml)
 
 Issues are public. Leave out credentials, account details, sign-in links, private code and raw logs.
 

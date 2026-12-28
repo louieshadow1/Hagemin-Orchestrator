@@ -6,11 +6,11 @@
 
 ## 安装或先体验
 
-**想先看效果**　下载[离线体验包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip)并完整解压。双击 `demo.html` 练习分工、切换和撤销，打开 `guide.html` 阅读使用指南。体验页使用模拟数据，无需密钥，不改反重力设置。本文配图里的模型、地址、端口和勾选状态均为示例。
+**想先看效果**　下载[离线体验包](https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip)并完整解压。双击 `demo.html` 练习分工、切换和撤销，打开 `guide.html` 阅读使用指南。体验页使用模拟数据，无需密钥，不改反重力设置。本文配图里的模型、地址、端口和勾选状态均为示例。
 
 **想在反重力里使用**　社区版 v2.3.3 适用于 Windows x64。Google 插件市场尚未上架。先打开一次支持 Sidecar 的反重力桌面版，确认能在模型菜单里选择「编排器」。
 
-1. 从 GitHub Releases 下载 [Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip) 和 [SHA256SUMS.txt](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/SHA256SUMS.txt)。文件名应以 `win-x64.zip` 结尾。源码压缩包不含运行文件。
+1. 从 GitHub Releases 下载 [Windows 安装包](https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip) 和 [SHA256SUMS.txt](https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/SHA256SUMS.txt)。文件名应以 `win-x64.zip` 结尾。源码压缩包不含运行文件。
 2. 安装包未签名。在下载目录用 PowerShell 执行下面的命令。将结果与校验清单内同名文件的 64 位摘要对照，若不一致就停止安装。
 
    ```powershell
@@ -111,4 +111,4 @@
 - **谁真正处理了任务？** 先确认可以向所选服务发送材料。在空白项目用[无隐私的小例子](../CONTRIBUTING.md#example)试一次。外部模型在同一会话的 Studio 活动里核对实际模型、回退和用量。简单任务可能只调用思考模型。
 - **要手写请求 Body 吗？** 日常使用只需选模型。右上角「?」里可以查看单个模型的请求示例。查看示例不会调用模型。请勿公开真实请求内容。
 
-[返回首页](../README.md) · [数据与撤销范围](../SECURITY.md) · [我卡在某一步](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml)
+[返回首页](../README.md) · [数据与撤销范围](../SECURITY.md) · [我卡在某一步](https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=01-help.yml)

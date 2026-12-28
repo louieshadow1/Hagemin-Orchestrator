@@ -7,7 +7,7 @@ body:
       value: |
         **这里的内容会公开。请勿上传密钥、账号、登录链接、真实代码、配置或原始日志。**
         Public report. Omit credentials, accounts, sign-in links, private code, configuration and raw logs.
-        [图解 / Guide](https://github.com/louieshadow1/orchestrator-router/blob/main/docs/guide.md) · [English](https://github.com/louieshadow1/orchestrator-router/blob/main/README.en.md)
+        [图解 / Guide](https://github.com/louieshadow1/Hagemin-Orchestrator/blob/main/docs/guide.md) · [English](https://github.com/louieshadow1/Hagemin-Orchestrator/blob/main/README.en.md)
   - type: textarea
     id: question
     attributes:
