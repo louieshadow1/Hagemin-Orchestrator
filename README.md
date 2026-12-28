@@ -17,7 +17,13 @@
   <a href="README.en.md">English</a>
 </p>
 
-> **目前开放文档预览。** 插件尚未在 Google Antigravity 市场上架。这里提供图解和用户支持，暂未发布安装包或源码。GitHub 的 Download ZIP 只会下载这些资料。
+<p align="center">
+  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-offline-demo.zip">免安装离线体验</a> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.0">v2.3.0 发布说明与校验值</a>
+</p>
+
+> **独立社区版 · 简体中文 · Windows x64**　当前通过 GitHub 手动安装，尚未在 Google Antigravity 市场上架。想先看看效果，可以下载离线体验包，解压后打开 `demo.html`，无需账号或密钥。
 
 日常改个小功能，可以直接用已有的 Gemini。遇到棘手的故障，可以让 Codex 分析原因、复核结果，让 DeepSeek 在收到委派后修改代码、运行测试。也可以让同一个模型兼任两个角色。
 
@@ -28,7 +34,11 @@
 
 ## 1. 怎么安装？
 
-适用 **Windows x64 桌面版**，界面为简体中文。先确认反重力支持 Sidecar 插件，模型菜单里能选「编排器 / Orchestrator」。等市场上架后，搜索「编排器速切」，核对发布者和权限，再从「插件 → 已安装」打开。插件由社区独立开发。
+1. 先打开一次 **Windows x64 版反重力**。确认支持 Sidecar 插件，模型菜单里能选「编排器 / Orchestrator」。
+2. [下载 Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-win-x64.zip)，**完整解压**。打开 `orchestrator-router` 文件夹，双击 **`安装到反重力.cmd`**。
+3. 回到「插件 → 已安装 → 编排器速切」。如果还没显示，保存工作后重开反重力。
+
+Windows 包未签名。运行前请[核对 SHA-256 和安装范围](docs/guide.md#install)。GitHub 的 Code → Download ZIP 下载的是源码，缺少安装用的运行文件。
 
 ## 2. 已有 Codex 和 DeepSeek，怎么一键用？
 
@@ -57,6 +67,17 @@
 
 **使用前看一眼「任务材料的去向」。** 外部模型和回退服务可能收到提示词、代码和工具结果，并产生费用。插件不附带账号或额度。[数据与权限](SECURITY.md)
 
+## 示例、源码和实测
+
+| 我想做什么 | 从这里开始 |
+| --- | --- |
+| 看一套可导入的方案 | [原生 Gemini](examples/05-native.json) · [双 Codex](examples/06-codex.json) · [Codex + Go](examples/04-codex-go.json) |
+| 查看请求 Body 和模型配置 | [单模型请求](plugin/examples/body.json) · [双角色配置](plugin/examples/04.settings.json) · [详细说明](plugin/README.md) |
+| 了解协作效果 | [两道合成题与离线复核](bench/README.md) · [分享你的验证方法](CONTRIBUTING.md#example) |
+| 阅读源码或本地构建 | [插件](plugin/) · [启动器](native/) · [测试](test/) · [构建指南](BUILD.md) |
+
+原创部分暂未指定开源许可证。[许可状态](RIGHTS.md) · [第三方组件与署名](THIRD_PARTY.md)
+
 ## 一起改进
 
 [使用求助](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml) · [分享模型实测](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml) · [提个建议](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml) · [已有问题](https://github.com/louieshadow1/orchestrator-router/issues)
@@ -65,4 +86,4 @@
 
 ## English
 
-Orchestrator Router is an independent Google Antigravity plugin for Windows x64. [Read the English guide](README.en.md) for service setup, context presets and verification. This repository currently provides documentation and support only.
+Orchestrator Router is an independent Google Antigravity plugin for Windows x64. [Read the English guide](README.en.md) for the manual installation, offline demo and model setup.

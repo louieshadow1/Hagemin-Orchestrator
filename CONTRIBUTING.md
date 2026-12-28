@@ -2,7 +2,7 @@
 
 [首页](README.md) · [图解](docs/guide.md) · [English](#english)
 
-仓库目前接受文档改进、问题反馈和兼容性记录。插件源码和安装包尚未公开。不会写代码也可以参与。
+欢迎改进文档、反馈使用问题或分享兼容性记录。不会写代码也可以参与。[下载与安装](docs/guide.md#install) · [从源码构建](BUILD.md) · [许可状态](RIGHTS.md)
 
 - **看不懂某一步**　[说说你卡在哪里](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml)。可以直接写「我有 DeepSeek 的会员，但不知道该点哪个入口」。
 - **想改一句文案**　提交文档修改，或[告诉我们原句和你的改法](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml)。
@@ -28,9 +28,15 @@
 
 如果比较两套方案，请保持题目、初始文件和验收条件相同，每次新开会话。先记录正确性，再记耗时和可见用量。用量看不到就写「未知」。一次短题的结果只描述当次表现，不能说明长项目的质量或通用排名。
 
+## 修改代码前
+
+在 [plugin/](plugin/) 中查找插件实现，独立测试放在 [test/](test/)。从仓库根目录运行 `node --test test/smoke.mjs`。改动界面后运行 `node tools/demo.mjs`，打开 `dist/demo.html` 验证操作。新增发布文件时同步检查 `tools/build.py` 和 `tools/source.py` 的文件清单。
+
+一次改动解决一个问题，写明验证步骤和未测试的范围。请勿提交运行文件、生成的 ZIP、真实账号配置或含个人信息的截图。
+
 ## English
 
-[Ask for help](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml), [suggest a change](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml) or [share a compatibility result](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml). Documentation fixes are welcome. No model calls are needed to contribute.
+[Ask for help](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml), [suggest a change](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml) or [share a compatibility result](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml). Documentation fixes are welcome. No model calls are needed to contribute. See the [build guide](BUILD.md) for local tests and the [licensing status](RIGHTS.md) before sharing changes.
 
 Optional test for an existing installation with permission to use external services. Calls may incur charges. In a new session and empty project, ask for a JavaScript function that removes duplicate integers in first-seen order without mutating its input. Ask it to write and run tests. Check the three examples above and verify the original input is intact.
 

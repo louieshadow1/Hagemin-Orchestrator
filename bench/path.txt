@@ -1,0 +1,8 @@
+合成编程题 B · 受限路线规划
+SQLite 3.40 或更高版本，只有两张表。
+jobs(jid INTEGER PRIMARY KEY, src TEXT, dst TEXT, budget INTEGER, hops INTEGER)
+edges(eid INTEGER PRIMARY KEY, a TEXT, b TEXT, fee INTEGER, gain INTEGER, color TEXT)
+各列非 NULL。节点是大小写敏感的非空 ASCII 字符串，可能是 A、AA、1、11 或包含逗号和竖线。eid 在 1..9999 内，fee 与 budget 为非负整数，gain 可负，color 是一个非空字母串，hops 在 0..6。图中不超过 12 个节点和 22 条边，可能有自环或平行边。
+对每个 job 独立选择从 src 到 dst 的有向路线，最多 hops 条边。路径不能重复经过同一节点（包括起点），相邻两边不能同色，total_fee 不超过 budget。若使用至少一条边，可以任选一条经过的边按原费用的一半向下取整付款，其余边付原价。也可不使用折扣。总收益是经过的边的 gain 之和。src=dst 时唯一合法路线是零条边，费用和收益为 0。
+依次比较总收益最大、实付总费用最少、边数最少、边的 eid 整数序列按数值字典序最小。若只因折扣使用位置不同而并列，仅返回一行。每个 job 依次输出 jid, 总收益, 实付总费用, 按路径顺序把十进制 eid 用英文逗号连接的字符串（无前导零）。零边路径字符串为空串。有 job 无合法路线也必须返回一行，后三列全为 NULL。结果按 jid 升序排列。
+仅使用一条 SQLite 查询，可使用递归 CTE 和窗口函数。不能依赖 JSON 扩展。

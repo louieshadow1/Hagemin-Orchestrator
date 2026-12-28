@@ -1,0 +1,8 @@
+合成编程题 A · 并发时段结算
+SQLite 3.40 或更高版本，只有表 spans(rid INTEGER PRIMARY KEY, team TEXT, sid TEXT, rev INTEGER, lo INTEGER, hi INTEGER, weight INTEGER, gone INTEGER)。所有列非 NULL；team、sid 是非空 ASCII 标识，weight 为正整数，gone 是 0 或 1。lo、hi、rev 为整数，lo 和 hi 可能为负，也可能远隔十亿。每一行是一条完整版本。
+按以下顺序处理。
+1. 同一 (team,sid) 仅保留 rev 最大的行，rev 并列取 rid 最大者，再忽略 gone=1 或 hi<=lo 的最终版本。不能复活旧版本。
+2. 有效记录覆盖半开时间段 [lo,hi)。每个 team 的每一时刻只归给一个 sid。先选 weight 最大者，同权时选 sid 按 SQLite BINARY 字典序最小者。
+3. 同一获胜 sid 的连续时段合并为一段。即使其他候选在中间加入又离开，只要胜者未改变，仍连续；有空档则分段。
+4. 每个实际赢过时长的 (team,sid) 输出一行，依次为 team, sid, 获胜时长总和, 连续获胜段数, 最长连续获胜段时长。按 team 再按 sid 的 BINARY 升序排列。没有记录就返回空集。
+只用一条 SQLite 查询，可含 CTE 和窗口函数。不得按每个时间单位展开。数据最多 80 行。

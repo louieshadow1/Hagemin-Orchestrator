@@ -1,0 +1,15 @@
+{
+  "format": "antigravity-router/v2",
+  "planner": {
+    "service": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "context": 272000
+  },
+  "executor": {
+    "service": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "context": 500000
+  }
+}

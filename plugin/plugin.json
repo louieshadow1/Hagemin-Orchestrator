@@ -1,0 +1,12 @@
+{
+  "name": "orchestrator-router",
+  "displayName": "编排器速切",
+  "version": "2.3.0",
+  "logo": "assets/logo.svg",
+  "description": "在反重力里连接已有模型，选择谁负责思考、谁负责工作。将常用分工和上下文保存为方案，按任务切换或撤销。",
+  "suggestedPrompts": [
+    "我第一次用编排器速切，怎么开始？",
+    "我有 Codex 和 DeepSeek，怎么一键切换？",
+    "怎么添加第三方模型，选择合适的上下文？"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "format": "antigravity-router/v2",
+  "planner": {
+    "service": "native",
+    "model": "Gemini Carbon (High)",
+    "effort": "高",
+    "context": null
+  },
+  "executor": {
+    "service": "native",
+    "model": "Gemini Helium (High)",
+    "effort": "高",
+    "context": null
+  }
+}

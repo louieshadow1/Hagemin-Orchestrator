@@ -1,0 +1,9 @@
+单条 WITH 查询，按以下 CTE 分层：
+
+1. **ver**：按(team,sid)分区，依 rev DESC、rid DESC 用 ROW_NUMBER 编号。valid 再取序号1且 gone=0、hi>lo，禁止提前过滤。
+2. **pts**：用 UNION 合并两端(team,t)去重。cells 按队分区、t 升序取 u=LEAD(t)，去掉尾行，得到半开原子段[t,u)。
+3. **cand**：内连同队满足 lo≤t<hi 的有效记录，按(team,t)分区，依 weight DESC、sid COLLATE BINARY ASC 编号。win 仅取第一，空档自然无行。
+4. **prev**：对 win 按(team,sid)分区、t 升序取 LAG(u)。grp 在下一层按相同分区和顺序，以 ROWS 前缀累加断段标志（前值等于t记0，否则记1，含首行），得到段号。不可嵌套窗口函数。
+5. **runs**：按(team,sid,段号)求段长 MAX(u)−MIN(t)。最终按(team,sid)分组，输出两键及段长的 SUM、COUNT(*)、MAX，两键各按 BINARY 升序。
+
+**检查点**：候选变化不误切段，空档必切段；各队获胜总时长等于有效区间并集长度；全无效返回空集。注意极端端点相减及求和的64位整数溢出风险。

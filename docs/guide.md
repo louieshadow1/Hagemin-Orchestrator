@@ -1,8 +1,32 @@
 # 从已有的模型开始
 
-[返回首页](../README.md) · [English](../README.en.md) · [选服务](#services) · [填 API](#api) · [选窗口](#context) · [保存与切换](#switch) · [核对结果](#verify)
+[返回首页](../README.md) · [English](../README.en.md) · [安装](#install) · [选服务](#services) · [填 API](#api) · [选窗口](#context) · [保存与切换](#switch) · [核对结果](#verify)
 
-**文档预览**　插件尚未上架。以下是安装后会看到的流程。图来自 2.3 系列的离线演示和测试环境，模型、地址、端口、勾选状态均为示例。按自己的账号权限和模型目录选择。
+<a name="install"></a>
+
+## 安装或先体验
+
+**想先看效果**　下载[离线体验包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-offline-demo.zip)并完整解压。双击 `demo.html` 练习分工、切换和撤销，打开 `guide.html` 阅读使用指南。体验页使用模拟数据，无需密钥，不改反重力设置。本文配图里的模型、地址、端口和勾选状态均为示例。
+
+**想在反重力里使用**　社区版 v2.3.0 适用于 Windows x64。Google 插件市场尚未上架。先打开一次支持 Sidecar 的反重力桌面版，确认能在模型菜单里选择「编排器」。
+
+1. 从 GitHub Releases 下载 [Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-win-x64.zip) 和 [SHA256SUMS.txt](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/SHA256SUMS.txt)。文件名应以 `win-x64.zip` 结尾。源码压缩包不含运行文件。
+2. 安装包未签名。在下载目录用 PowerShell 执行下面的命令。将结果与校验清单内同名文件的 64 位摘要对照，若不一致就停止安装。
+
+   ```powershell
+   Get-FileHash .\Antigravity-Orchestrator-Router-2.3.0-win-x64.zip -Algorithm SHA256
+   ```
+
+3. 完整解压 ZIP，进入 `orchestrator-router`，双击 **`安装到反重力.cmd`**。看到安装完成或同版本校验通过后，在反重力打开「插件 → 已安装 → 编排器速切」。若未刷新，保存工作后重开反重力。
+
+<details>
+<summary>安装位置、升级与回退</summary>
+
+安装目录为 `%USERPROFILE%\.gemini\config\plugins\orchestrator-router`，仅对当前 Windows 用户生效。已识别的原版 1.2.0、2.0.0、2.1.0、2.2.0 会先核对并备份到 `%USERPROFILE%\.gemini\config\orchestrator-router-backups`。遇到自改版、额外文件或未知版本，先单独备份并核对，避免覆盖自己的改动。
+
+回退前先在「我的方案」撤销需要恢复的设置，再停用插件、保存工作并完全退出反重力。保留当前目录的备份，按[安装维护说明](../plugin/README.md)恢复已核对的旧版。请勿同时启用两个同名实例。[数据与权限](../SECURITY.md)
+
+</details>
 
 <a name="services"></a>
 

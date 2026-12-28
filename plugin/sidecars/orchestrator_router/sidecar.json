@@ -1,0 +1,28 @@
+{
+  "command": "${PLUGIN_ROOT}/runtime/node.exe",
+  "args": [
+    "main.mjs"
+  ],
+  "restart_policy": "on-failure",
+  "display_name": "编排器速切",
+  "description": "编排器速切 2.3，连接模型、选择分工，保存和切换常用方案。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "编排器速切",
+    "views": [
+      {
+        "path": "/sidebar",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_SIDEBAR",
+        "title": "编排器速切"
+      },
+      {
+        "path": "/pane",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "编排器速切"
+      }
+    ]
+  }
+}

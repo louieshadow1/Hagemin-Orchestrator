@@ -1,0 +1,6 @@
+{
+  "orchestrator": {
+    "planner": "GPT-6.3-Astra (Extra)",
+    "executor": "deepseek-v4.1-flash (High)"
+  }
+}

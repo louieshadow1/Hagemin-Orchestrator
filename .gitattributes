@@ -1,0 +1,4 @@
+* text=auto eol=lf
+plugin/** -text
+native/Host.cs -text
+*.png binary

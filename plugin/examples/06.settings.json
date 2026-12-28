@@ -1,0 +1,6 @@
+{
+  "orchestrator": {
+    "planner": "GPT-6.3-Astra (Extra)",
+    "executor": "GPT-6.2-Sol (High)"
+  }
+}

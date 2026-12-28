@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-28",
+  "ids": [
+    [
+      "coverage",
+      "gpt-6.3-astra"
+    ],
+    [
+      "coverage",
+      "deepseek-v4.1-flash"
+    ],
+    [
+      "coverage",
+      "gpt-6.2-sol"
+    ],
+    [
+      "path",
+      "gpt-6.3-astra"
+    ],
+    [
+      "path",
+      "gpt-6.2-sol"
+    ],
+    [
+      "path",
+      "deepseek-v4.1-flash"
+    ]
+  ],
+  "hashes": [
+    "ef6c5250168d0b9b72d965fdf72054e7470c5e833de108efe51563ebbdee5a5c",
+    "34084fa7cba91871abb85484a21d95e12a6d20baa5bfed4a5b03a42e692ae804"
+  ],
+  "planNote": "你是思考模型。只提出一个可在 SQLite 中落地的实现计划，列出关键 CTE、状态、排序、陷阱和检查点。不要给完整 SQL。中文，不超过 550 字。不要调用工具。",
+  "workNote": "你是工作模型。按题意独立核对下方的规划，修正其潜在错误。只输出一条完整的 SQLite 查询，以 WITH 或 SELECT 开始，不要 Markdown、解释或注释。不要使用工具。",
+  "planner": "xhigh",
+  "executor": "high",
+  "limit": 6,
+  "judging": "whole tasks, total correct fixtures, faster if >=20% shorter pooled time, else lower attributable Codex input+output tokens",
+  "grader": "d093caf12f17016ac128c19be0e5c747ed6c19921913dfb326d983d550fdd8c7",
+  "records": [
+    {
+      "task": "coverage",
+      "requested": "gpt-6.3-astra",
+      "promptHash": "32f04d83e97404d9a5822cd96e173e0b82d7ae4028f9f6b85c4192252e435daf",
+      "actual": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "ms": 30026,
+      "in": 430,
+      "out": 1205,
+      "cache": 0,
+      "digest": "f8ca94ac7dd093d520957ac112e8b6f7c7d1926a911a580fcf2ad889fb4e9c26",
+      "status": 200
+    },
+    {
+      "task": "coverage",
+      "requested": "deepseek-v4.1-flash",
+      "promptHash": "0b6f3de973cee204569996db7611f6f818852bf99f2f15c9a130fd9a5bbbdcb9",
+      "status": 400,
+      "outcome": "http_error",
+      "score": null
+    },
+    {
+      "task": "coverage",
+      "requested": "gpt-6.2-sol",
+      "promptHash": "0b6f3de973cee204569996db7611f6f818852bf99f2f15c9a130fd9a5bbbdcb9",
+      "actual": "gpt-6.2-sol",
+      "effort": "high",
+      "ms": 27587,
+      "in": 788,
+      "out": 1319,
+      "cache": 0,
+      "digest": "5316195ccfcd22866b2e01e0a4225ff4f0cce8f8aac029f9349bea2d82a16027",
+      "status": 200,
+      "score": 40
+    },
+    {
+      "task": "path",
+      "requested": "gpt-6.3-astra",
+      "promptHash": "eb1fcfc3be21e2e147c885a16f968dc8c92f407b2a627fc7f3a91fa58f9b567e",
+      "actual": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "ms": 40117,
+      "in": 501,
+      "out": 1612,
+      "cache": 0,
+      "digest": "96720508b70dd6a87ef269fb9a55165113066c4313166c3f8d81933c12222a5a",
+      "status": 200
+    },
+    {
+      "task": "path",
+      "requested": "gpt-6.2-sol",
+      "promptHash": "38207c6295e3c073a55029170c899e93feb358cd53ed4ea0a204d1a4287ce170",
+      "actual": "gpt-6.2-sol",
+      "effort": "high",
+      "ms": 40379,
+      "in": 886,
+      "out": 1956,
+      "cache": 0,
+      "digest": "18efc2fadb80adc481a5dedf48eb9d8fec536f59d5a8d159a11b25f6675d1df6",
+      "status": 200,
+      "score": 40
+    },
+    {
+      "task": "path",
+      "requested": "deepseek-v4.1-flash",
+      "promptHash": "38207c6295e3c073a55029170c899e93feb358cd53ed4ea0a204d1a4287ce170",
+      "status": 200,
+      "outcome": "no_gradable_artifact",
+      "score": null
+    }
+  ]
+}
