@@ -31,15 +31,49 @@ try {
   const snap = name => page.screenshot({path:fileURLToPath(new URL(name+".png",output)),fullPage:true,animations:"disabled"});
   const checkLayout = async () => assert.equal(await page.evaluate(() =>
     document.documentElement.scrollWidth <= innerWidth + 1), true, "horizontal overflow");
+  const checkHajimi = async () => {
+    const art = find(".art img");
+    await art.evaluate(img => img.decode());
+    await find("header img").evaluate(img => img.decode());
+    const valid = await art.evaluate(img => {
+      const image = img.getBoundingClientRect();
+      const card = img.closest(".intro, .hero");
+      const frame = card.getBoundingClientRect();
+      const text = card.querySelector("h2").getBoundingClientRect();
+      return image.width > 45 && image.right <= frame.right && image.left > text.right &&
+        image.top >= frame.top && image.bottom < frame.bottom;
+    });
+    assert(valid, "Hajimi must clear the card title and borders at " + page.viewportSize().width);
+  };
+  const checkArtworkSizes = async () => {
+    const original = page.viewportSize();
+    for (const width of [280,320,375,510,511,696,821,1000]) {
+      await page.setViewportSize({ width, height:850 });
+      await checkHajimi();
+      await checkLayout();
+    }
+    await page.setViewportSize(original);
+  };
   await page.goto(url.href);
   assert.deepEqual(problems,[]);
   await find('[data-act="codex"]').waitFor();
+  await checkArtworkSizes();
   await snap("start");
   const menu=await find('nav button:not(.manual)').allTextContents();
   assert.deepEqual(menu,["我的模型","我的编排器","我的方案"]);
   await tap("pairPreview");
   assert.match(await find("#planner-model option:checked").innerText(),/Astra/);
   assert.match(await find("#executor-model option:checked").innerText(),/flash/i);
+  await tap("windows","balanced");
+  await find("#executor-tokens").selectOption("64000");
+  await snap("roles");
+  await tap("review");
+  await find("#allowContext").check();
+  await find("#store").check();
+  await find("#planName").fill("日常开发");
+  await snap("review");
+  await tap("services");
+  await tap("pairPreview");
   assert.doesNotMatch(await find("#planner-model").innerText(),/Helium|Hydrogen|Sonnet|Sol/);
   assert.doesNotMatch(await find("#executor-model").innerText(),/Carbon|Opus|Astra/);
   await tap("services");
@@ -144,10 +178,13 @@ try {
   assert.equal(await find("article.plan").count(),7);
   await tap("quick","astra-dp");
   assert.match(await find(".routeStatus").innerText(),/离线模拟/);
+  await checkArtworkSizes();
   await snap("library");
   await checkLayout();
   await page.setViewportSize({width:375,height:850});
   await checkLayout();
+  await checkHajimi();
+  await snap("small-home");
   await tap("help");await find("summary").filter({hasText:"实测能说明"}).click();
   await tap("evidence"); await checkLayout();
   assert.equal((await find(".results").textContent()).match(/缺测/g)?.length,2);

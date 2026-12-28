@@ -39,12 +39,12 @@ node test/demo.mjs
 
 ```powershell
 python -B tools/build.py
-agy plugin validate .\dist\Antigravity-Orchestrator-Router-2.3.0-win-x64-local.zip --strict --json
+agy plugin validate .\dist\Antigravity-Orchestrator-Router-2.3.2-win-x64-local.zip --strict --json
 ```
 
 第二条仅用于装有 agy CLI 的环境。严格验证检查插件结构，真实路由仍需在宿主中按实际响应确认。打包结果和旁侧校验值在 `dist/`。可用 `--runtime-dir` 指定其他只含可信输入的目录。若缺编译器、依赖或散列不匹配，先核对版本与来源。升级网关时还需核对 `plugin/app/gateway.mjs` 的运行时校验。
 
-A fresh compile may change the helper's resources, timestamps and hash. It is a local unsigned build. Avoid overwriting a modified install. To build the 2.3.0 release with the existing helper, provide the verified original 2.0.0 `Host.exe` as a third input and run `python -B tools/build.py --reuse-host`. This flag skips compilation. The 2.0.0 ZIP that supplied the original helper has SHA-256 `8cfbddb858e7374c99f2409e95a99e4257369e5c01fbd016b52098f9960e4a6d`. Compression library versions and line endings may also affect the final hash.
+A fresh compile may change the helper's resources, timestamps and hash. It is a local unsigned build. Avoid overwriting a modified install. To build the 2.3.2 release with the existing helper, provide the verified original 2.0.0 `Host.exe` as a third input and run `python -B tools/build.py --reuse-host`. This flag skips compilation. The 2.0.0 ZIP that supplied the original helper has SHA-256 `8cfbddb858e7374c99f2409e95a99e4257369e5c01fbd016b52098f9960e4a6d`. Compression library versions and line endings may also affect the final hash.
 
 ## 代码入口 / Code map
 

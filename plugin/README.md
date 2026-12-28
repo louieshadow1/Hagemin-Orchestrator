@@ -129,10 +129,10 @@ ChatGPT 订阅登录和购买 OpenAI API 用量是两条不同路径。若使用
 
 ## 开发者与安装维护
 
-编排器速切 2.3.0 是独立社区项目。Windows x64 包内含 Node 24.21.0、agy-byom 1.5.13 和第三方许可。外部服务经第三方网关连接。真实可用性取决于宿主、账号和平台。界面示例不能保证任意模型可用。
+编排器速切 2.3.2 是独立社区项目。Windows x64 包内含 Node 24.21.0、agy-byom 1.5.13 和第三方许可。外部服务经第三方网关连接。真实可用性取决于宿主、账号和平台。界面示例不能保证任意模型可用。
 
 - 在反重力的 **插件 → 已安装 → 编排器速切** 打开面板。如提示审阅，请自行核对。若界面仍为旧版，保存工作后重开反重力。插件装入 `%USERPROFILE%\.gemini\config\plugins\orchestrator-router`，对本机当前用户的工作区生效。
-- 已有原版 1.2.0、2.0.0、2.1.0 或 2.2.0 会先核对全部文件并备份到 `%USERPROFILE%\.gemini\config\orchestrator-router-backups`。同版重复安装只校验。自改版或同名未知版本会停止，先单独备份再处理。1.0 的「编排器预设」独立保留，避免两个面板同时改设置。
+- 已有原版 1.2.0、2.0.0、2.1.0、2.2.0 或 2.3.0 会先核对全部文件并备份到 `%USERPROFILE%\.gemini\config\orchestrator-router-backups`。同版重复安装只校验。自改版或同名未知版本会停止，先单独备份再处理。1.0 的「编排器预设」独立保留，避免两个面板同时改设置。
 
 ## Body 与配置
 
@@ -143,5 +143,5 @@ ChatGPT 订阅登录和购买 OpenAI API 用量是两条不同路径。若使用
 - 连接不确定时先刷新。端口被其他版本占用时插件会停止连接，避免把 Key 交给错误进程。若显示保存结果不确定，先检查 Studio 和模型目录，再决定是否重试。
 - 「撤销」按字段恢复最近一次应用的模型和共享窗口。保留其他设置，最多记录 20 次。新增连接、账户和自定义收藏单独管理。1.x 版切换历史不参与 2.3 的撤销。并发变动、异常中断或目录重新排序时，先核对当前槽位及模型实际名称。
 - 方案和撤销记录位于 `%LOCALAPPDATA%\AntigravityPresets\router-v2.json`。桌面选择保存在 `%USERPROFILE%\.gemini\config\config.json` 的两个编排字段，CLI 选择保存在 `%USERPROFILE%\.gemini\antigravity-cli\settings.json`。网关使用 `%APPDATA%\agy-byom` 或用户指定的 AGY_BYOM_CONFIG_DIR，单独管理密钥、证书和登录。
-- 回退前核对后续改动，按需要撤销本版应用。在插件管理禁用新版，保存工作并完全退出，移出当前插件目录。可将备份中的 1.2.0、2.0.0、2.1.0 或 2.2.0 目录以原插件 ID 放回。保留商城插件、已有网关和账户。确认任务已结束后可在自行打开的网关窗口按 Ctrl+C。
-- 参考 [Google 插件](https://antigravity.google/docs/plugins/)、[Sidecar](https://antigravity.google/docs/sidecars/)、[模型](https://antigravity.google/docs/models/) 及 [网关源码](https://github.com/minhdevtry/agy-byom/tree/v1.5.13)。界面取色参考本机独立主题 Obsidian Prism，绘制了新的棱镜图形，无需加载主题脚本。
+- 回退前核对后续改动，按需要撤销本版应用。在插件管理禁用新版，保存工作并完全退出，移出当前插件目录。可将备份中的 1.2.0、2.0.0、2.1.0、2.2.0 或 2.3.0 目录以原插件 ID 放回。保留商城插件、已有网关和账户。确认任务已结束后可在自行打开的网关窗口按 Ctrl+C。
+- 参考 [Google 插件](https://antigravity.google/docs/plugins/)、[Sidecar](https://antigravity.google/docs/sidecars/)、[模型](https://antigravity.google/docs/models/) 及 [网关源码](https://github.com/minhdevtry/agy-byom/tree/v1.5.13)。头像和横幅使用哈基米原图，图像随插件提供，无需联网。

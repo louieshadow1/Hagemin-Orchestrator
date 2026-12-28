@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/logo.svg" width="72" alt="">
+  <a href="docs/images/hajimi.jpg"><img src="plugin/assets/logo.svg" width="112" alt="Hajimi · Open the original picture"></a>
 </p>
 
 <h1 align="center">Orchestrator Router</h1>
@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-win-x64.zip">Download for Windows x64</a></strong> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-offline-demo.zip">Offline demo</a> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.0">v2.3.0 release notes and checksums</a>
+  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-win-x64.zip">Download for Windows x64</a></strong> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-offline-demo.zip">Offline demo</a> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.2">v2.3.2 release notes and checksums</a>
 </p>
 
 > **Community release with a Simplified Chinese interface.** Installation is manual. This plugin has not yet been listed in the Antigravity Marketplace. To try the workflow without a login or API key, extract the offline demo and open `demo.html`.
@@ -34,7 +34,7 @@ The **planner** breaks down a task and reviews the result. The **worker** edits 
 ## 1. Installation and requirements
 
 1. Open Antigravity desktop on Windows x64 at least once. Check for Sidecar support and Orchestrator access.
-2. Download the [Windows package](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-win-x64.zip). This community build is unsigned. In PowerShell, run `Get-FileHash .\Antigravity-Orchestrator-Router-2.3.0-win-x64.zip -Algorithm SHA256` in your download folder and compare it with [SHA256SUMS.txt](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/SHA256SUMS.txt).
+2. Download the [Windows package](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-win-x64.zip). This community build is unsigned. In PowerShell, run `Get-FileHash .\Antigravity-Orchestrator-Router-2.3.2-win-x64.zip -Algorithm SHA256` in your download folder and compare it with [SHA256SUMS.txt](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/SHA256SUMS.txt).
 3. Extract the entire archive. In `orchestrator-router`, double-click **`安装到反重力.cmd`**. Open **编排器速切** under installed plugins. Save your work and restart Antigravity if needed.
 
 The installer copies the plugin to the current user's Antigravity plugin folder. The source archive under Code → Download ZIP omits the runtime binaries. [Upgrade and recovery notes in Chinese](docs/guide.md#install).

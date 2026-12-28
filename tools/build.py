@@ -78,7 +78,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--runtime-dir', type=Path, default=ROOT / '.cache/runtime')
     parser.add_argument('--reuse-host', action='store_true',
-                        help='Use the pinned original 2.0.0 Host.exe when rebuilding the 2.3.0 release.')
+                        help='Use the pinned original 2.0.0 Host.exe when rebuilding a community release.')
     args = parser.parse_args()
     files = {'使用指南.html': guide()}
     for name in SOURCES:

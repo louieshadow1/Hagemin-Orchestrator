@@ -12,9 +12,9 @@
 <body>
 <div id="shell">
   <header>
-    <img src="/logo.svg" width="34" height="34" alt="">
+    <img src="/logo.svg" width="34" height="34" alt="哈基米">
     <h1>编排器速切</h1>
-    <span class="version">2.3</span>
+    <span class="version">2.3.2</span>
     <span class="space"></span>
     <button class="status" id="health" data-act="services">检测中</button>
     <button class="iconbtn" id="refresh" data-act="refresh" title="重新检测" aria-label="重新检测">
@@ -31,41 +31,40 @@
   <main id="view" tabindex="-1"><div class="skeleton">正在读取本机模型目录…</div></main>
 </div>
 <dialog id="dialog" aria-labelledby="modalTitle"></dialog>
-<template id="glass">
-  <svg class="art" viewBox="0 0 500 200" fill="none" aria-hidden="true" preserveAspectRatio="xMaxYMid meet">
-   <defs>
-    <linearGradient id="beam" x2="1" y2=".2"><stop stop-color="#335df2" stop-opacity="0"/><stop offset=".56" stop-color="#769ef8" stop-opacity=".65"/><stop offset=".8" stop-color="#e6e2ff"/><stop offset="1" stop-color="#75e4ff"/></linearGradient>
-    <linearGradient id="edge"><stop stop-color="#f3ddff"/><stop offset=".46" stop-color="#a0caff"/><stop offset="1" stop-color="#49c5fe" stop-opacity=".33"/></linearGradient>
-    <linearGradient id="aqua" x1="0" y1="1" x2=".7" y2=".1"><stop stop-color="#79e5ff"/><stop offset=".17" stop-color="#2c73c7"/><stop offset=".28" stop-color="#081c43"/><stop offset=".61" stop-color="#172752"/><stop offset=".85" stop-color="#4d7abd"/><stop offset="1" stop-color="#c7dbff"/></linearGradient>
-    <linearGradient id="violet" x1=".14" y1=".05" x2=".7" y2="1"><stop stop-color="#faecff"/><stop offset=".19" stop-color="#8677e5"/><stop offset=".33" stop-color="#261956"/><stop offset=".83" stop-color="#110f2e"/><stop offset="1" stop-color="#716ade"/></linearGradient>
-    <linearGradient id="facet" x2="1" y2="1"><stop stop-color="#a6e7ff"/><stop offset=".32" stop-color="#6583ec"/><stop offset=".65" stop-color="#2e2c70"/><stop offset="1" stop-color="#ea97fc"/></linearGradient>
-    <linearGradient id="ray"><stop stop-color="#efbbff"/><stop offset="1" stop-color="#ac6cff" stop-opacity="0"/></linearGradient>
-    <radialGradient id="halo"><stop stop-color="#718cff" stop-opacity=".46"/><stop offset="1" stop-color="#6a77ff" stop-opacity="0"/></radialGradient>
-    <filter id="bloom" x="-40%" y="-200%" width="180%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
-   </defs>
-   <ellipse cx="323" cy="117" rx="145" ry="112" fill="url(#halo)"/>
-   <g opacity=".8">
-    <path d="M0 147 Q72 146 146 113 T287 96" stroke="url(#beam)" stroke-width="5" filter="url(#bloom)"/>
-    <path d="M0 149 Q93 137 142 118 T288 97" stroke="url(#beam)" stroke-width="1.5"/>
-    <path d="M0 166 Q97 148 165 118 T288 98" stroke="url(#beam)" stroke-width=".65"/>
-    <path d="M0 125 Q69 148 149 110 T288 95" stroke="url(#beam)" stroke-width=".55"/>
-   </g>
-   <g transform="rotate(5 330 100)">
-    <path d="M249 133 327 21 357 140 324 174Z" fill="url(#aqua)" stroke="#9fdcff"/>
-    <path d="M327 21 423 137 324 174 352 130Z" fill="url(#violet)" stroke="url(#edge)"/>
-    <path d="M249 133 352 130 423 137 324 174Z" fill="url(#facet)" opacity=".88"/>
-    <path d="M287 125 327 21 352 130 324 174Z" fill="#07162f" opacity=".67"/>
-    <path d="m327 21-7 79 32 30-65-5Z" fill="url(#facet)" opacity=".56"/>
-    <path d="m249 133 38-8 37 49m3-153-7 79 32 30 71 7m-103-37-33 25 65 5-28 44" stroke="url(#edge)" stroke-width=".75"/>
-    <path d="m327 21-40 104-38 8 75 41 99-37-71-7Z" stroke="url(#edge)" stroke-width="1.2"/>
-    <path d="m249 133 75 41 99-37" stroke="#a1c1ff" stroke-width="4" opacity=".75" filter="url(#bloom)"/>
-    <path d="m249 133 75 41 99-37" stroke="url(#edge)" stroke-width="1.5"/>
-   </g>
-   <path d="M271 96 360 104 500 51M360 104l140-4m-140 4 140 40" stroke="url(#ray)" stroke-width="6" filter="url(#bloom)"/>
-   <path d="m271 96 89 8 140-54m-140 54 140-26m-140 26 140-5m-140 5 140 23" stroke="url(#ray)" stroke-width="1.45"/>
-   <path d="m271 96 89 8 140 42m-140-42 140 58" stroke="url(#edge)" stroke-width="1" opacity=".9"/>
-   <g fill="#f5f8ff"><circle cx="271" cy="96" r="2"/><circle cx="360" cy="104" r="2.5"/><circle cx="334" cy="21" r="1.5"/></g>
-  </svg>
+<template id="hajimi">
+  <span class="art" aria-hidden="true">
+    <svg class="trails" viewBox="0 0 500 200" fill="none">
+      <defs>
+        <linearGradient id="stream">
+          <stop stop-color="#668bff" stop-opacity="0"/><stop offset=".42" stop-color="#90baff"/>
+          <stop offset=".76" stop-color="#e5b3ff"/><stop offset="1" stop-color="#dba5ff" stop-opacity=".08"/>
+        </linearGradient>
+        <radialGradient id="halo"><stop stop-color="#a382ff" stop-opacity=".42"/><stop offset="1" stop-color="#7757ee" stop-opacity="0"/></radialGradient>
+        <path id="spark" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10"/>
+        <g id="paw">
+          <ellipse cx="-11" cy="-1" rx="3.7" ry="5.5" transform="rotate(-25 -11 -1)"/>
+          <ellipse cx="-4" cy="-8" rx="3.7" ry="5.6" transform="rotate(-7 -4 -8)"/>
+          <ellipse cx="5" cy="-8" rx="3.7" ry="5.6" transform="rotate(8 5 -8)"/>
+          <ellipse cx="12" cy="-1" rx="3.7" ry="5.5" transform="rotate(28 12 -1)"/>
+          <path d="M-9 7Q0-8 9 7C16 18 4 13 0 13S-16 18-9 7Z"/>
+        </g>
+      </defs>
+      <ellipse cx="325" cy="100" rx="201" ry="137" fill="url(#halo)"/>
+      <g stroke="url(#stream)">
+        <path d="M0 123C153 25 194 208 500 68" stroke-width="1.5" opacity=".87"/>
+        <path d="M0 137C145 24 215 207 500 79" opacity=".44"/>
+        <path d="M0 152C183 165 208 24 500 108" opacity=".44"/>
+        <path d="M0 143C193 181 209 5 500 121" opacity=".63"/>
+      </g>
+      <use href="#paw" transform="translate(202 63) rotate(-23) scale(.78)" fill="#a8c5ff" opacity=".75"/>
+      <use href="#paw" transform="translate(435 124) rotate(21) scale(.86)" fill="#e5afff" opacity=".74"/>
+      <use href="#spark" transform="translate(243 124) scale(1.17)" fill="#dbedff"/>
+      <use href="#spark" transform="translate(220 142) scale(.6)" fill="#99bcff"/>
+      <use href="#spark" transform="translate(412 59) scale(1.2)" fill="#f0caff"/>
+      <use href="#spark" transform="translate(429 42) scale(.57)" fill="#fbe3ff"/>
+    </svg>
+    <img src="/logo.svg" width="136" height="136" alt="">
+  </span>
 </template>
 </body>
 </html>

@@ -14,7 +14,7 @@ EXTRAS = (
     'tools/source.py', 'tools/build.py', 'tools/demo.mjs', 'tools/simulator.js',
     'native/Host.cs', 'test/smoke.mjs', 'test/demo.mjs',
     'examples/04-codex-go.json', 'examples/05-native.json', 'examples/06-codex.json',
-    'docs/guide.md', 'docs/images/logo.svg', 'docs/images/services.png',
+    'docs/guide.md', 'docs/images/logo.svg', 'docs/images/hajimi.jpg', 'docs/images/services.png',
     'docs/images/profiles.png', 'docs/images/roles.png', 'docs/images/review.png',
     'docs/images/mixed.png', 'tools/guide.py',
     'bench/README.md', 'bench/measurements.json', 'bench/grade.py', 'bench/replay.py',
@@ -34,7 +34,7 @@ def portable(name):
     if path.is_symlink() or not path.resolve().is_relative_to(ROOT) or not path.is_file():
         raise ValueError(f'Unsafe or missing source file {name}')
     data = path.read_bytes()
-    if path.suffix != '.png':
+    if path.suffix not in ('.png', '.jpg'):
         data.decode('utf-8')
         if b'\0' in data or SENSITIVE.search(data):
             raise ValueError(f'Review possible private data in {name}')

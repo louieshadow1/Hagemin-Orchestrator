@@ -11,7 +11,8 @@ const known=new Map([
   ["0a87aa7376eec1f36fa54f07ee1254ee05586270a96b02f9d4ca3398084c414b","1.2.0"],
   ["1deb6fcec23c0a742b3cdb8ee49555857760474f495d6e687553c6277f737966","2.0.0"],
   ["74c73a12a9e8842ebddcab32c6f9b52807abcc5bf4be60048c7de7d300938777","2.1.0"],
-  ["536cc8529c36c343b6cc6b3e8c25aaa7d319cdfcc02fe0d7567d81ab66b52b1b","2.2.0"]
+  ["536cc8529c36c343b6cc6b3e8c25aaa7d319cdfcc02fe0d7567d81ab66b52b1b","2.2.0"],
+  ["2209ee3c163a56acbd6669a4e1841a5e5d35cb6be861baacdab43ef9078b9f8a","2.3.0"]
 ]);
 const digest=f=>createHash("sha256").update(fs.readFileSync(f)).digest("hex");
 function verify(base){
@@ -68,7 +69,7 @@ function install(){
     transfer(src,staging,files);
     if(fs.existsSync(target))throw Error("安装位置已变化，已停止。");
     fs.renameSync(staging,target);
-    console.log("已安装编排器速切 2.3。");return;
+    console.log("已安装编排器速切 2.3.2。");return;
   }
   const old=verify(target);
   if(old.get(manifest)===files.get(manifest)){console.log("已经是同一版本，所有文件校验通过。");return}
@@ -95,7 +96,7 @@ function install(){
     }catch{throw Error("升级中断，发现后续改动。请先检查备份与插件目录。")}
     throw Error("升级未完成，已核对旧版本。请保存工作并退出客户端后重试。");
   }
-  console.log("已从 "+version+" 升级到 2.3.0，保留模型与账号设置。");
+  console.log("已从 "+version+" 升级到 2.3.2，保留模型与账号设置。");
 }
 try{
   install();

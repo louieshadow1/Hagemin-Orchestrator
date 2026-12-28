@@ -9,6 +9,8 @@
 | Antigravity Sidecar SDK | 宿主加载面板 | [Google 文档](https://antigravity.google/docs/sidecars/)，由宿主提供，源码包不含 SDK |
 | Playwright、Chromium | 可选的独立浏览器测试 | [Playwright](https://playwright.dev/)，由测试者自行提供 |
 
-源代码包省略所有第三方运行文件。Windows 构建把两项运行依赖与对应声明一起打包。请在再分发之前核对使用版本、依赖及原始许可。界面以 Obsidian Prism 的配色为参考，棱镜由内联 SVG 绘制，无需安装该主题。
+源代码包省略所有第三方运行文件。Windows 构建把两项运行依赖与对应声明一起打包。请在再分发之前核对使用版本、依赖及原始许可。
+
+页面和插件头像使用维护者提供的[哈基米原图](docs/images/hajimi.jpg)，原图保留画面中的署名。图片的权利归原权利人所有。The Hajimi image was supplied by the maintainer. Its original attribution is preserved.
 
 Runtime binaries, SDKs, accounts and tokens are excluded from the source bundle. Windows builds include Node.js and agy-byom with upstream notices. Keep those notices intact and review the applicable terms before redistribution. See [BUILD.md](BUILD.md) for version pins and [RIGHTS.md](RIGHTS.md) for the project's own licensing status.

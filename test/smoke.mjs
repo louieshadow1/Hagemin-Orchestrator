@@ -9,6 +9,15 @@ import {seed} from "../plugin/app/template.mjs";
 import {resolve, roles} from "../plugin/app/catalog.mjs";
 
 const read = f => JSON.parse(readFileSync(f,"utf8"));
+
+test("Hajimi avatar embeds the original JPEG without a remote request", () => {
+  const local = name => readFileSync(new URL("../" + name, import.meta.url));
+  const photo = local("docs/images/hajimi.jpg").toString("base64");
+  const layout = local("docs/images/logo.svg").toString();
+  const logo = local("plugin/assets/logo.svg").toString();
+  assert(photo.length > 0 && layout.includes('href="hajimi.jpg"'));
+  assert(logo === layout.replace('href="hajimi.jpg"', 'href="data:image/jpeg;base64,' + photo + '"'));
+});
 const write = (f,x) => writeFileSync(f,JSON.stringify(x));
 const pair = (s,id) => s.plans.find(t => t.id === id);
 const models = s => s.active.map(id => s.items.find(m => m.id === id));

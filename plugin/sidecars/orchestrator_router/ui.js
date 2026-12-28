@@ -24,7 +24,7 @@ const dataIcons={
 const icon=name=>`<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="${dataIcons[name]}"/></svg>`;
 const btn=(act,label,kind="",arg="",disabled=false,tip="")=>`<button type="button" class="${kind}" data-act="${act}" data-id="${esc(arg)}" ${disabled?"disabled":""} ${tip?'title="'+esc(tip)+'" aria-label="'+esc(tip)+'"':""}>${label}</button>`;
 const opt=(value,name,selected,disabled=false)=>`<option value="${esc(value)}" ${selected?"selected":""} ${disabled?"disabled":""}>${esc(name)}</option>`;
-const art=()=>$("glass").innerHTML;
+const art=()=>$("hajimi").innerHTML;
 const callout=(text,warn=false)=>`<div class="callout ${warn?"warn":""}">${esc(text)}</div>`;
 const modelName=m=>esc(m?.label||"未选择");
 const pill=t=>`<span class="pill">${esc(t)}</span>`;

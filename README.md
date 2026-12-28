@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/logo.svg" width="72" alt="">
+  <a href="docs/images/hajimi.jpg"><img src="plugin/assets/logo.svg" width="112" alt="哈基米，点击查看完整原图"></a>
 </p>
 
 <h1 align="center">编排器速切 · Orchestrator Router</h1>
@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-offline-demo.zip">免安装离线体验</a> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.0">v2.3.0 发布说明与校验值</a>
+  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-offline-demo.zip">免安装离线体验</a> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.2">v2.3.2 发布说明与校验值</a>
 </p>
 
 > **独立社区版 · 简体中文 · Windows x64**　当前通过 GitHub 手动安装，尚未在 Google Antigravity 市场上架。想先看看效果，可以下载离线体验包，解压后打开 `demo.html`，无需账号或密钥。
@@ -35,7 +35,7 @@
 ## 1. 怎么安装？
 
 1. 先打开一次 **Windows x64 版反重力**。确认支持 Sidecar 插件，模型菜单里能选「编排器 / Orchestrator」。
-2. [下载 Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.0/Antigravity-Orchestrator-Router-2.3.0-win-x64.zip)，**完整解压**。打开 `orchestrator-router` 文件夹，双击 **`安装到反重力.cmd`**。
+2. [下载 Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-win-x64.zip)，**完整解压**。打开 `orchestrator-router` 文件夹，双击 **`安装到反重力.cmd`**。
 3. 回到「插件 → 已安装 → 编排器速切」。如果还没显示，保存工作后重开反重力。
 
 Windows 包未签名。运行前请[核对 SHA-256 和安装范围](docs/guide.md#install)。GitHub 的 Code → Download ZIP 下载的是源码，缺少安装用的运行文件。
