@@ -1,43 +1,68 @@
-# 编排器速切 · Orchestrator Router
+<p align="center">
+  <img src="docs/images/logo.svg" width="72" alt="">
+</p>
 
-**谷歌反重力插件（Google Antigravity）** · Windows x64 · 简体中文 · 独立社区项目
+<h1 align="center">编排器速切 · Orchestrator Router</h1>
 
-在反重力里给不同任务保存不同的模型分工。例如，日常改动用 Gemini，排查复杂故障时让 Codex 制定计划、DeepSeek 负责修改和测试。下次换任务，在「我的方案」里点一下「切换」即可。
+<p align="center">
+  <strong>谷歌反重力插件 · Google Antigravity</strong><br>
+  选谁来想，选谁来做。存成一套方案，下次一键切换。
+</p>
 
-[查看讨论与反馈](https://github.com/louieshadow1/orchestrator-router/issues)　·　[提交问题](https://github.com/louieshadow1/orchestrator-router/issues/new)　·　[English](#english)
+<p align="center">
+  <a href="docs/guide.md">看图上手</a> ·
+  <a href="docs/guide.md#api">添加第三方模型</a> ·
+  <a href="docs/guide.md#context">上下文预设</a> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/issues/new/choose">提问与反馈</a> ·
+  <a href="README.en.md">English</a>
+</p>
 
-> **发布状态**　当前仓库提供插件介绍与用户支持。插件尚未在 Google Antigravity 市场上架，仓库暂未提供安装包或源码。
+> **目前开放文档预览。** 插件尚未在 Google Antigravity 市场上架。这里提供图解和用户支持，暂未发布安装包或源码。GitHub 的 Download ZIP 只会下载这些资料。
 
-## 两个模型怎样分工
+日常改个小功能，可以直接用已有的 Gemini。遇到棘手的故障，可以让 Codex 分析原因、复核结果，让 DeepSeek 在收到委派后修改代码、运行测试。也可以让同一个模型兼任两个角色。
 
-| 角色 | 负责什么 |
-| --- | --- |
-| 思考模型 | 理解需求、拆解任务、检查结果 |
-| 工作模型 | 收到委派后查阅文件、修改代码、运行测试 |
+<p align="center">
+  <a href="docs/guide.md#switch"><img src="docs/images/profiles.png" width="600" alt="离线演示中已选 Codex + Go。上方显示思考模型和工作模型，下方可切换其他方案。"></a>
+  <br><sub>「我的方案」离线演示 · 模型名称和可用状态均为示例</sub>
+</p>
 
-可以让同一个模型兼任两个角色。插件保存并切换配置，实际是否委派由 Antigravity 决定。
+## 1. 怎么安装？
 
-## 如何使用
+适用 **Windows x64 桌面版**，界面为简体中文。先确认反重力支持 Sidecar 插件，模型菜单里能选「编排器 / Orchestrator」。等市场上架后，搜索「编排器速切」，核对发布者和权限，再从「插件 → 已安装」打开。插件由社区独立开发。
 
-1. **我的模型**　只用 Google 原生模型时，直接预览分工。使用 Codex 时，通过本机网关的 BYOM Studio 连接 ChatGPT。DeepSeek 官方 Key 在「自定义 API」里添加，OpenCode Go 签发的 Key 走「OpenCode Go」入口。
-2. **我的编排器**　分别选择思考模型和工作模型，检查上下文与任务材料的去向。初次使用建议沿用当前窗口。点「只保存方案」可以保留现有默认设置。
-3. **我的方案**　选择方案，点「切换」，按提示确认共享窗口变化。新建编排器会话，核对实际模型。需要回退时点「撤销」。
+## 2. 已有 Codex 和 DeepSeek，怎么一键用？
 
-| 上下文预设 | 思考模型 | 工作模型 |
+先看 **DeepSeek 的密钥由谁签发**。首次在「我的模型」启动网关，打开 BYOM Studio 登录 ChatGPT，确认能选到 Codex。接下来只走对应的一条路。
+
+| 你手上的服务 | 第一次怎么接 | 以后怎么用 |
 | --- | --- | --- |
+| OpenCode Go 提供的 DeepSeek | 在「OpenCode Go」填写 Go Key，确认两边模型都可用 | 「我的方案 → Codex + Go → 切换」 |
+| DeepSeek 官方 API | 「自定义 API → 添加 API → 填入 DeepSeek 官方示例」，再填官方 Key | 选 Codex 思考、DeepSeek 工作，保存后按方案名切换 |
+| 只有聊天会员，没拿到 API Key | 先确认服务商是否提供 API 权限 | 可以先用已有的 Gemini 或 Codex |
+
+切换后按提示确认，**新建编排器会话**。反重力决定是否委派任务。想先试着搭配，选「只保存方案」就能保留原来的默认设置。[看切换和验证步骤 →](docs/guide.md#switch)
+
+## 3. 只有 Gemini，或想加其他国产模型呢？
+
+- **只用 Gemini**　从「我的模型 → Google 原生 → 预览分工」开始，无需启动网关。
+- **国产或自建 API**　[按图填写协议、根地址、模型 ID 和窗口上限](docs/guide.md#api)。有支持工具调用的兼容服务就可以尝试，无需先订阅 Codex。
+
+| 上下文 | 思考模型 | 工作模型 |
+| --- | ---: | ---: |
+| 首次建议 | 沿用当前 | 沿用当前 |
 | 日常 | 128K | 256K |
 | 大项目 | 272K | 500K |
 
-预设仅在两个模型都支持相应窗口时可用。原生模型的上下文由宿主管理。调整共享模型的窗口可能影响其他会话。
+两列分别是两个角色的窗口上限，不能相加。只有符合条件的组合才会显示快捷档，原生模型由反重力管理。[如何选择窗口 →](docs/guide.md#context)
 
-## 使用前请留意
+**使用前看一眼「任务材料的去向」。** 外部模型和回退服务可能收到提示词、代码和工具结果，并产生费用。插件不附带账号或额度。[数据与权限](SECURITY.md)
 
-- 需要支持 Sidecar 的 Windows x64 桌面版和编排器权限。插件不提供订阅或额外额度。聊天会员与 API 权限由服务商分别管理。
-- 外部模型连接使用第三方本机网关。提示词、代码与工具结果可能交给所选服务或回退服务，并产生费用。使用团队代码前，请核对数据授权。
-- [提交问题](https://github.com/louieshadow1/orchestrator-router/issues/new)时，请写明版本、复现步骤、预期和实际结果。**请勿公开密钥、登录链接、私人代码、完整配置或未经遮挡的截图。**
+## 一起改进
+
+[使用求助](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml) · [分享模型实测](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml) · [提个建议](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml) · [已有问题](https://github.com/louieshadow1/orchestrator-router/issues)
+
+第一次接触 AI 也欢迎来提问。说说你在哪一步卡住、原本想完成什么就够了。**所有 Issue 都是公开的，请勿粘贴密钥、账号、登录链接、私人代码或完整日志。**
 
 ## English
 
-Orchestrator Router is an independent community plugin for Google Antigravity on Windows x64. Save a planner, a worker and their context settings as a profile. Switch profiles for a new session, or undo the last change. Antigravity decides when to delegate work.
-
-This repository currently hosts documentation and [user support](https://github.com/louieshadow1/orchestrator-router/issues). The plugin is not yet listed in the Antigravity Marketplace. No installer or source code is published here. Please omit credentials, private code and raw logs from public reports.
+Orchestrator Router is an independent Google Antigravity plugin for Windows x64. [Read the English guide](README.en.md) for service setup, context presets and verification. This repository currently provides documentation and support only.

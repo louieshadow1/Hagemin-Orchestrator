@@ -1,0 +1,43 @@
+name: "模型实测 · Compatibility"
+description: "分享已有的模型组合和实际结果。Share an observation, including failures."
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。请勿上传密钥、账号、登录链接、真实代码、配置或原始日志。**
+        Public report. Omit credentials, accounts, sign-in links, private code, configuration and raw logs.
+        无需追加付费测试。Use an existing observation. [示例 / Example](https://github.com/louieshadow1/orchestrator-router/blob/main/CONTRIBUTING.md#example)
+  - type: input
+    id: pair
+    attributes:
+      label: "思考模型和工作模型 / Planner and worker"
+      description: "写公开模型名或服务名即可，省略私有地址。Public names only, no private endpoints."
+      placeholder: "Codex → DeepSeek (OpenCode Go)"
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: "实际观察到了什么？ / What did you observe?"
+      options:
+        - "只保存或切换 / Saved or switched only"
+        - "只观察到思考模型 / Planner only"
+        - "观察到两个角色 / Both roles observed"
+        - "发生了回退 / Fallback observed"
+        - "调用失败 / Request failed"
+        - "不确定 / Unsure"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "做了什么，结果怎样？ / Task and result"
+      description: "先说任务是否完成。可补充如何验证、耗时和用量。Include checks, time and usage if known."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "版本和上下文（可选） / Versions and context, if known"
+      placeholder: "Windows x64 · 插件版本 · 思考 128K / 工作 256K"

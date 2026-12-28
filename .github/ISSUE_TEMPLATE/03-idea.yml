@@ -1,0 +1,21 @@
+name: "改进建议 · Suggest a change"
+description: "希望减少一步操作、改进说明或支持新场景。Suggest a workflow or documentation fix."
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。请勿上传密钥、账号、登录链接、真实代码、配置或原始日志。**
+        Public report. Omit credentials, accounts, sign-in links, private code, configuration and raw logs.
+  - type: textarea
+    id: need
+    attributes:
+      label: "你想更容易地完成什么？ / What would you like to do more easily?"
+      placeholder: "读到添加模型这一步，我想先知道自己的订阅能用哪个入口。"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "有没有更顺手的做法？（可选） / How could it work better?"
+      description: "可以提一个按钮名，或写一句更易懂的提示。A button label or a clearer sentence is welcome."

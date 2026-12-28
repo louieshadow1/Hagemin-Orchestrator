@@ -1,0 +1,32 @@
+name: "使用求助 · Get help"
+description: "不知道下一步点哪里，或操作结果与预期不同。Ask a question or report a problem."
+title: "[Help] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。请勿上传密钥、账号、登录链接、真实代码、配置或原始日志。**
+        Public report. Omit credentials, accounts, sign-in links, private code, configuration and raw logs.
+        [图解 / Guide](https://github.com/louieshadow1/orchestrator-router/blob/main/docs/guide.md) · [English](https://github.com/louieshadow1/orchestrator-router/blob/main/README.en.md)
+  - type: textarea
+    id: question
+    attributes:
+      label: "想做什么，卡在哪里？ / What did you try and what happened?"
+      description: "写一句话就可以。如果能重现，请附上步骤和预期结果。One sentence is fine. Steps and expectations help."
+      placeholder: "我想让 Codex 和 DeepSeek 配合，但不知道选 Go 还是自定义 API。"
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: "在哪一步？ / Which step?"
+      options:
+        - "还没安装或只看了文档 / Before installing"
+        - "接入账号或 API / Connect a service"
+        - "选择模型和窗口 / Models and context"
+        - "切换、验证或撤销 / Switch, verify or undo"
+        - "其他或不确定 / Other or unsure"
+  - type: input
+    id: versions
+    attributes:
+      label: "反重力和插件版本（知道再填） / App and plugin versions, if known"
