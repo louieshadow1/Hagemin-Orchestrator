@@ -11,6 +11,6 @@
 
 源代码包省略所有第三方运行文件。Windows 构建把两项运行依赖与对应声明一起打包。请在再分发之前核对使用版本、依赖及原始许可。
 
-页面和插件头像使用维护者提供的[哈基米原图](docs/images/hajimi.jpg)，原图保留画面中的署名。图片的权利归原权利人所有。The Hajimi image was supplied by the maintainer. Its original attribution is preserved.
+页面和插件头像使用维护者提供的[哈基米原图](docs/images/hajimi.jpg)，原图保留画面中的署名。图片的权利归原权利人所有，项目的 [MIT 许可证](LICENSE) 不覆盖这张图片。The Hajimi image was supplied by the maintainer. Its original attribution is preserved. The project’s MIT license excludes this artwork.
 
 Runtime binaries, SDKs, accounts and tokens are excluded from the source bundle. Windows builds include Node.js and agy-byom with upstream notices. Keep those notices intact and review the applicable terms before redistribution. See [BUILD.md](BUILD.md) for version pins and [RIGHTS.md](RIGHTS.md) for the project's own licensing status.

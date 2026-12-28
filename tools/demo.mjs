@@ -87,7 +87,10 @@ html{scroll-padding-top:64px}
 `;
 const logo = Buffer.from(get("../plugin/assets/logo.svg")).toString("base64");
 let html = between(ui("html"),"<title>","</head>",`<meta http-equiv="Content-Security-Policy" content="${policy}">
-<title>编排器速切 · 离线体验</title><style>${ui("css")}\n${extra}</style>`);
+<title>哈gemin 编排器 · 离线体验</title><style>${ui("css")}\n${extra}</style>`);
+// Keep the notice with the demo even when it is shared as a single HTML file.
+const notice = get("../LICENSE").trim().replaceAll("<","&lt;").replaceAll(">","&gt;");
+html = html.replace("<head>", () => "<head>\n<!-- Original project code and documentation only. The Hajimi artwork is excluded.\n" + notice + "\n-->");
 html = html.replaceAll('src="/logo.svg"','src="data:image/svg+xml;base64,'+logo+'"')
   .replace("<body>",`<body>
 <aside id="demo"><div><b>离线体验</b><small>全部模拟<span> · 不联网，不写入设置</span> · 请勿输入密钥</small><button id="mode" class="link">明暗</button><button class="link" id="restart">重置</button></div></aside>`)

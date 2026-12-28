@@ -69,11 +69,15 @@ def guide():
             figure = f'<details><summary>看图找入口 · 多种服务</summary><figure><img src="data:image/png;base64,{screenshot}" alt="在我的模型中选择多种服务，思考为 Google 原生，工作为自定义 API"><figcaption>离线演示使用 Example Model。正式版请核对自己的服务名称与模型 ID。</figcaption></figure></details>'
         sections.append(f'<section id="{key}"><div class="num">{n:02d}</div><h2>{inline(heading)}</h2>{prose(body)}{figure}<a class="top" href="#choose">返回选择 ↑</a></section>')
     first, more = title.split('\n', 1)
+    license_text = (ROOT / 'LICENSE').read_text('utf8').strip()
     page = f"""<!doctype html>
+<!-- Original project code and documentation only. The Hajimi artwork is excluded.
+{html.escape(license_text, quote=False)}
+-->
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>编排器速切 · 介绍与使用指南</title><style>{STYLE}</style></head>
+<title>哈gemin 编排器 · 介绍与使用指南</title><style>{STYLE}</style></head>
 <body><div class="page"><header><div class="mark"><img alt="" src="data:image/svg+xml;base64,{logo}" width="45" height="45">
 <div><h1>{inline(first[2:])}</h1><small>Google Antigravity · Windows x64 · v{version}</small></div></div>
 <div class="lead">{prose(more)}</div></header>

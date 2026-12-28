@@ -10,6 +10,28 @@ import {resolve, roles} from "../plugin/app/catalog.mjs";
 
 const read = f => JSON.parse(readFileSync(f,"utf8"));
 
+test("name, stable plugin ID, sidecar titles and MIT notice agree", () => {
+  const source = file => readFileSync(new URL("../" + file, import.meta.url), "utf8");
+  const plugin = JSON.parse(source("plugin/plugin.json"));
+  const panel = "plugin/sidecars/orchestrator_router/";
+  const sidecar = JSON.parse(source(panel + "sidecar.json"));
+  assert.equal(plugin.name, "orchestrator-router");
+  assert.equal(plugin.displayName, "哈gemin 编排器");
+  for (const name of [sidecar.display_name, sidecar.ui_config.display_name,
+                      ...sidecar.ui_config.views.map(view => view.title)]) {
+    assert.equal(name, plugin.displayName);
+  }
+  const html = source(panel + "ui.html");
+  assert(html.includes("<h1>" + plugin.displayName + "</h1>"));
+  assert(html.includes('<span class="version">' + plugin.version + '</span>'));
+  assert.match(source("LICENSE"), /^MIT License\s+Copyright \(c\) 2026 louieshadow1\s+Permission is hereby granted/);
+  for (const page of ["README.md","README.en.md"]) {
+    const readme = source(page);
+    assert(readme.includes(plugin.displayName) && readme.includes('href="LICENSE"'));
+    assert(readme.includes("/releases/tag/v" + plugin.version));
+  }
+});
+
 test("Hajimi avatar embeds the original JPEG without a remote request", () => {
   const local = name => readFileSync(new URL("../" + name, import.meta.url));
   const photo = local("docs/images/hajimi.jpg").toString("base64");

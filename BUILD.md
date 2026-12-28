@@ -15,7 +15,7 @@ node tools/demo.mjs
 node test/demo.mjs
 ```
 
-运行 `python -B tools/source.py` 生成源码包和离线体验包。使用 Python 3.10+ 和 Node.js 24。脚本只收入文件清单指定的内容，输出到 `dist/`。体验包只含 `demo.html` 与 `guide.html`。 / Run `python -B tools/source.py` to build the source and offline demo archives. Review the allowlist when adding a new file.
+运行 `python -B tools/source.py` 生成源码包和离线体验包。使用 Python 3.10+ 和 Node.js 24。脚本只收入文件清单指定的内容，输出到 `dist/`。体验包包含 `demo.html`、`guide.html`、`LICENSE` 与 `RIGHTS.md`。两个 HTML 文件也内嵌 MIT 许可声明，便于单独分发。 / Run `python -B tools/source.py` to build the source and offline demo archives. Review the allowlist when adding a new file.
 
 ## 目录 / Repository layout
 
@@ -39,12 +39,12 @@ node test/demo.mjs
 
 ```powershell
 python -B tools/build.py
-agy plugin validate .\dist\Antigravity-Orchestrator-Router-2.3.2-win-x64-local.zip --strict --json
+agy plugin validate .\dist\Hagemin-Orchestrator-2.3.3-win-x64-local.zip --strict --json
 ```
 
 第二条仅用于装有 agy CLI 的环境。严格验证检查插件结构，真实路由仍需在宿主中按实际响应确认。打包结果和旁侧校验值在 `dist/`。可用 `--runtime-dir` 指定其他只含可信输入的目录。若缺编译器、依赖或散列不匹配，先核对版本与来源。升级网关时还需核对 `plugin/app/gateway.mjs` 的运行时校验。
 
-A fresh compile may change the helper's resources, timestamps and hash. It is a local unsigned build. Avoid overwriting a modified install. To build the 2.3.2 release with the existing helper, provide the verified original 2.0.0 `Host.exe` as a third input and run `python -B tools/build.py --reuse-host`. This flag skips compilation. The 2.0.0 ZIP that supplied the original helper has SHA-256 `8cfbddb858e7374c99f2409e95a99e4257369e5c01fbd016b52098f9960e4a6d`. Compression library versions and line endings may also affect the final hash.
+A fresh compile may change the helper's resources, timestamps and hash. It is a local unsigned build. Avoid overwriting a modified install. To build the 2.3.3 release with the existing helper, provide the verified original 2.0.0 `Host.exe` as a third input and run `python -B tools/build.py --reuse-host`. This flag skips compilation. The 2.0.0 ZIP that supplied the original helper has SHA-256 `8cfbddb858e7374c99f2409e95a99e4257369e5c01fbd016b52098f9960e4a6d`. Compression library versions and line endings may also affect the final hash.
 
 ## 代码入口 / Code map
 
@@ -58,4 +58,4 @@ A fresh compile may change the helper's resources, timestamps and hash. It is a 
 | [build.py](tools/build.py) | 源文件白名单、运行文件校验、编译与打包 / packaging |
 | [guide.py](tools/guide.py) | 将插件内的 README 与混用示例截图生成无脚本的离线指南。运行 `python -B tools/guide.py` 可独立预览 |
 
-调整 UI 后重新生成演示并运行浏览器测试，检查模拟页仍无密钥框与网络请求。请勿将自用网关配置、运行文件、真实目录或测试照片纳入源码。Preserve upstream notices in every build. See [THIRD_PARTY.md](THIRD_PARTY.md).
+调整 UI 后重新生成演示并运行浏览器测试，检查模拟页仍无密钥框与网络请求。请勿将自用网关配置、运行文件、真实目录或测试照片纳入源码。Include [LICENSE](LICENSE), [RIGHTS.md](RIGHTS.md) and all applicable upstream notices in every release. See [THIRD_PARTY.md](THIRD_PARTY.md).

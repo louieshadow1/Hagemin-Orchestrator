@@ -2,7 +2,7 @@
   <a href="docs/images/hajimi.jpg"><img src="plugin/assets/logo.svg" width="112" alt="哈基米，点击查看完整原图"></a>
 </p>
 
-<h1 align="center">编排器速切 · Orchestrator Router</h1>
+<h1 align="center">哈gemin 编排器</h1>
 
 <p align="center">
   <strong>谷歌反重力插件 · Google Antigravity</strong><br>
@@ -14,13 +14,14 @@
   <a href="docs/guide.md#api">添加第三方模型</a> ·
   <a href="docs/guide.md#context">上下文预设</a> ·
   <a href="https://github.com/louieshadow1/orchestrator-router/issues/new/choose">提问与反馈</a> ·
+  <a href="LICENSE">MIT 许可证</a> ·
   <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-offline-demo.zip">免安装离线体验</a> ·
-  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.2">v2.3.2 发布说明与校验值</a>
+  <strong><a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">免安装离线体验</a> ·
+  <a href="https://github.com/louieshadow1/orchestrator-router/releases/tag/v2.3.3">v2.3.3 发布说明与校验值</a>
 </p>
 
 > **独立社区版 · 简体中文 · Windows x64**　当前通过 GitHub 手动安装，尚未在 Google Antigravity 市场上架。想先看看效果，可以下载离线体验包，解压后打开 `demo.html`，无需账号或密钥。
@@ -35,8 +36,10 @@
 ## 1. 怎么安装？
 
 1. 先打开一次 **Windows x64 版反重力**。确认支持 Sidecar 插件，模型菜单里能选「编排器 / Orchestrator」。
-2. [下载 Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.2/Antigravity-Orchestrator-Router-2.3.2-win-x64.zip)，**完整解压**。打开 `orchestrator-router` 文件夹，双击 **`安装到反重力.cmd`**。
-3. 回到「插件 → 已安装 → 编排器速切」。如果还没显示，保存工作后重开反重力。
+2. [下载 Windows 安装包](https://github.com/louieshadow1/orchestrator-router/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip)，**完整解压**。打开 `orchestrator-router` 文件夹，双击 **`安装到反重力.cmd`**。
+3. 回到「插件 → 已安装 → 哈gemin 编排器」。如果还没显示，保存工作后重开反重力。
+
+**从旧版升级**　插件 ID 和配置目录保持不变。使用原版 v2.3.2 的用户可以直接安装新版，安装程序会先校验并备份旧版，保留已保存的方案。
 
 Windows 包未签名。运行前请[核对 SHA-256 和安装范围](docs/guide.md#install)。GitHub 的 Code → Download ZIP 下载的是源码，缺少安装用的运行文件。
 
@@ -76,7 +79,7 @@ Windows 包未签名。运行前请[核对 SHA-256 和安装范围](docs/guide.m
 | 了解协作效果 | [两道合成题与离线复核](bench/README.md) · [分享你的验证方法](CONTRIBUTING.md#example) |
 | 阅读源码或本地构建 | [插件](plugin/) · [启动器](native/) · [测试](test/) · [构建指南](BUILD.md) |
 
-原创部分暂未指定开源许可证。[许可状态](RIGHTS.md) · [第三方组件与署名](THIRD_PARTY.md)
+原创代码和文档采用 [MIT 许可证](LICENSE)。欢迎修改和再发布，请保留版权及许可声明。哈基米原图另有权利归属。[许可范围](RIGHTS.md) · [第三方组件与署名](THIRD_PARTY.md)
 
 ## 一起改进
 
@@ -86,4 +89,4 @@ Windows 包未签名。运行前请[核对 SHA-256 和安装范围](docs/guide.m
 
 ## English
 
-Orchestrator Router is an independent Google Antigravity plugin for Windows x64. [Read the English guide](README.en.md) for the manual installation, offline demo and model setup.
+哈gemin 编排器 (Hagemin Orchestrator) is an independent Google Antigravity plugin for Windows x64. [Read the English guide](README.en.md) for the manual installation, offline demo and model setup.

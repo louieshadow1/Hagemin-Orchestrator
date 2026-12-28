@@ -12,7 +12,8 @@ const known=new Map([
   ["1deb6fcec23c0a742b3cdb8ee49555857760474f495d6e687553c6277f737966","2.0.0"],
   ["74c73a12a9e8842ebddcab32c6f9b52807abcc5bf4be60048c7de7d300938777","2.1.0"],
   ["536cc8529c36c343b6cc6b3e8c25aaa7d319cdfcc02fe0d7567d81ab66b52b1b","2.2.0"],
-  ["2209ee3c163a56acbd6669a4e1841a5e5d35cb6be861baacdab43ef9078b9f8a","2.3.0"]
+  ["2209ee3c163a56acbd6669a4e1841a5e5d35cb6be861baacdab43ef9078b9f8a","2.3.0"],
+  ["96a011103466716d48a87e2e017d7520732975a6360884d75cfebce0f2a4a91e","2.3.2"]
 ]);
 const digest=f=>createHash("sha256").update(fs.readFileSync(f)).digest("hex");
 function verify(base){
@@ -69,7 +70,7 @@ function install(){
     transfer(src,staging,files);
     if(fs.existsSync(target))throw Error("安装位置已变化，已停止。");
     fs.renameSync(staging,target);
-    console.log("已安装编排器速切 2.3.2。");return;
+    console.log("已安装「哈gemin 编排器」2.3.3。");return;
   }
   const old=verify(target);
   if(old.get(manifest)===files.get(manifest)){console.log("已经是同一版本，所有文件校验通过。");return}
@@ -96,9 +97,9 @@ function install(){
     }catch{throw Error("升级中断，发现后续改动。请先检查备份与插件目录。")}
     throw Error("升级未完成，已核对旧版本。请保存工作并退出客户端后重试。");
   }
-  console.log("已从 "+version+" 升级到 2.3.2，保留模型与账号设置。");
+  console.log("已从 "+version+" 升级到 2.3.3，保留模型与账号设置。");
 }
 try{
   install();
-  console.log("打开 Antigravity → 扩展插件 → 编排器速切。若仍显示旧界面，保存任务后重开客户端。");
+  console.log("打开 Antigravity → 插件 → 已安装 → 哈gemin 编排器。若仍显示旧界面，保存任务后重开客户端。");
 }catch(e){console.error(e.code?"安装未完成，请检查文件、访问权限与客户端占用。":e.message);process.exitCode=1}

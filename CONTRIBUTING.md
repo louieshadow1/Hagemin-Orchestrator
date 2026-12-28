@@ -2,7 +2,9 @@
 
 [首页](README.md) · [图解](docs/guide.md) · [English](#english)
 
-欢迎改进文档、反馈使用问题或分享兼容性记录。不会写代码也可以参与。[下载与安装](docs/guide.md#install) · [从源码构建](BUILD.md) · [许可状态](RIGHTS.md)
+欢迎改进文档、反馈使用问题或分享兼容性记录。不会写代码也可以参与。[下载与安装](docs/guide.md#install) · [从源码构建](BUILD.md) · [MIT 许可证](LICENSE) · [许可范围](RIGHTS.md)
+
+请只提交你有权在 MIT 许可下分享的代码和文档。涉及外部素材时，请注明来源与授权。
 
 - **看不懂某一步**　[说说你卡在哪里](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml)。可以直接写「我有 DeepSeek 的会员，但不知道该点哪个入口」。
 - **想改一句文案**　提交文档修改，或[告诉我们原句和你的改法](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml)。
@@ -36,7 +38,7 @@
 
 ## English
 
-[Ask for help](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml), [suggest a change](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml) or [share a compatibility result](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml). Documentation fixes are welcome. No model calls are needed to contribute. See the [build guide](BUILD.md) for local tests and the [licensing status](RIGHTS.md) before sharing changes.
+[Ask for help](https://github.com/louieshadow1/orchestrator-router/issues/new?template=01-help.yml), [suggest a change](https://github.com/louieshadow1/orchestrator-router/issues/new?template=03-idea.yml) or [share a compatibility result](https://github.com/louieshadow1/orchestrator-router/issues/new?template=02-compatibility.yml). Documentation fixes are welcome. No model calls are needed to contribute. See the [build guide](BUILD.md) for local tests and the [MIT License](LICENSE) and [license scope](RIGHTS.md) before sharing changes.
 
 Optional test for an existing installation with permission to use external services. Calls may incur charges. In a new session and empty project, ask for a JavaScript function that removes duplicate integers in first-seen order without mutating its input. Ask it to write and run tests. Check the three examples above and verify the original input is intact.
 

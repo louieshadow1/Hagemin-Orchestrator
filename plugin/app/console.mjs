@@ -12,7 +12,7 @@ async function run(){
   if(process.argv[2]==="gateway"){
     const {port}=endpoint(p);
     if(!pinned(binary)||owner(port))throw Error("端口占用或网关版本不符，已停止。");
-    process.title="编排器速切 · 本地网关";
+    process.title="哈gemin 编排器 · 本地网关";
     console.log("本机网关 127.0.0.1:"+port+"\n使用期间请保留本窗口。任务结束后按 Ctrl+C 停止网关。");
     const c=spawn(binary,["serve","--config",p.byom],{stdio:["inherit","inherit","pipe"],env:gatewayEnv(p),windowsHide:false});
     c.stderr.setEncoding("utf8");

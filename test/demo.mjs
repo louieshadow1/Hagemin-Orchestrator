@@ -50,11 +50,20 @@ try {
     for (const width of [280,320,375,510,511,696,821,1000]) {
       await page.setViewportSize({ width, height:850 });
       await checkHajimi();
+      const fits = await find("header h1").evaluate(h => {
+        const title = h.getBoundingClientRect();
+        const status = document.querySelector("#health").getBoundingClientRect();
+        return title.right <= status.left && h.scrollWidth <= h.clientWidth + 1 &&
+          title.height < 1.6 * parseFloat(getComputedStyle(h).fontSize);
+      });
+      assert(fits, "Keep the complete plugin name on one line at " + width);
       await checkLayout();
     }
     await page.setViewportSize(original);
   };
   await page.goto(url.href);
+  assert.equal(await find("header h1").innerText(), "哈gemin 编排器");
+  assert.equal(await page.title(), "哈gemin 编排器 · 离线体验");
   assert.deepEqual(problems,[]);
   await find('[data-act="codex"]').waitFor();
   await checkArtworkSizes();
@@ -197,6 +206,8 @@ try {
   if (process.argv.includes("--guide")) {
     await page.setViewportSize({width:1160,height:889});
     await page.goto(guide.href);
+    assert.equal(await find("header h1").innerText(), "哈gemin 编排器");
+    assert.equal(await page.title(), "哈gemin 编排器 · 介绍与使用指南");
     await checkLayout();
     await page.screenshot({path:fileURLToPath(new URL("guide.png",output))});
     assert.equal(await find("section").count(),11);

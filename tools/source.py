@@ -3,12 +3,12 @@ import json
 import re
 import subprocess
 from hashlib import sha256
-from build import ROOT, SOURCES, write_zip
+from build import ROOT, SOURCES, PROJECT_NOTICES, write_zip
 from guide import guide
 
 EXTRAS = (
     '.gitattributes', '.gitignore', 'README.md', 'README.en.md', 'BUILD.md',
-    'CONTRIBUTING.md', 'SECURITY.md', 'THIRD_PARTY.md', 'RIGHTS.md',
+    'CONTRIBUTING.md', 'SECURITY.md', 'THIRD_PARTY.md', *PROJECT_NOTICES,
     '.github/ISSUE_TEMPLATE/01-help.yml', '.github/ISSUE_TEMPLATE/02-compatibility.yml',
     '.github/ISSUE_TEMPLATE/03-idea.yml',
     'tools/source.py', 'tools/build.py', 'tools/demo.mjs', 'tools/simulator.js',
@@ -45,8 +45,6 @@ def main():
     subprocess.run(['node', 'tools/demo.mjs'], cwd=ROOT, check=True)
     files = {'plugin/' + name: portable('plugin/' + name) for name in SOURCES}
     files.update({name: portable(name) for name in EXTRAS})
-    if (ROOT / 'LICENSE').exists():
-        files['LICENSE'] = portable('LICENSE')
     files['demo.html'] = portable('dist/demo.html')
     (ROOT/'dist/guide.html').write_bytes(guide())
     files['guide.html'] = portable('dist/guide.html')
@@ -55,10 +53,10 @@ def main():
     version = json.loads(files['plugin/plugin.json'])['version']
     if not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version):
         raise ValueError('Check plugin version')
-    stem = f'Antigravity-Orchestrator-Router-{version}'
+    stem = f'Hagemin-Orchestrator-{version}'
     demo_name = stem + '-offline-demo'
     write_zip(ROOT / 'dist' / (demo_name + '.zip'), demo_name,
-              {page: files[page] for page in ('demo.html', 'guide.html')})
+              {page: files[page] for page in ('demo.html', 'guide.html', *PROJECT_NOTICES)})
     name = stem + '-source'
     write_zip(ROOT / 'dist' / (name + '.zip'), name, files)
 

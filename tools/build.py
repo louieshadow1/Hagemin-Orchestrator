@@ -10,6 +10,7 @@ import zipfile
 from guide import guide
 
 ROOT = Path(__file__).resolve().parents[1]
+PROJECT_NOTICES = ('LICENSE', 'RIGHTS.md')
 SOURCES = (
     'README.md', 'plugin.json', 'assets/logo.svg',
     'app/actions.mjs', 'app/catalog.mjs', 'app/console.mjs', 'app/desktop.mjs',
@@ -81,6 +82,11 @@ def main():
                         help='Use the pinned original 2.0.0 Host.exe when rebuilding a community release.')
     args = parser.parse_args()
     files = {'使用指南.html': guide()}
+    for name in PROJECT_NOTICES:
+        path = ROOT / name
+        if path.is_symlink() or not path.is_file():
+            raise SystemExit(f'Missing or invalid release notice {name}')
+        files[name] = path.read_bytes()
     for name in SOURCES:
         path = ROOT / 'plugin' / name
         if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(ROOT / 'plugin'):
@@ -97,7 +103,7 @@ def main():
     if len(version.split('.')) != 3 or not all(x.isdecimal() for x in version.split('.')):
         raise ValueError('Expected a numeric major.minor.patch version')
     suffix = 'repack' if args.reuse_host else 'local'
-    write_zip(out / f'Antigravity-Orchestrator-Router-{version}-win-x64-{suffix}.zip',
+    write_zip(out / f'Hagemin-Orchestrator-{version}-win-x64-{suffix}.zip',
               'orchestrator-router', files)
 
 
