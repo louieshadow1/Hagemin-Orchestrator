@@ -1,37 +1,37 @@
 <p align="center">
-  <a href="docs/images/hajimi.jpg"><img src="plugin/assets/logo.svg" width="112" alt="哈基米，点击查看完整原图"></a>
+  <a href="docs/images/hajimi.jpg"><img src="plugin/assets/logo.svg" width="60" alt="哈基米，点击查看完整原图"></a>
 </p>
 
-<h1 align="center">哈gemin 编排器</h1>
+<h1 align="center">哈gemin 编排器<br><sub>Hagemin Orchestrator</sub></h1>
 
 <p align="center">
-  <strong>谷歌反重力插件 · Google Antigravity</strong><br>
-  选谁来想，选谁来做。存成一套方案，下次一键切换。
+  <strong>选谁来想，选谁来做。</strong><br>
+  为 Google Antigravity 保存模型分工和上下文设置，下次一键切换。
 </p>
 
 <p align="center">
-  <a href="docs/guide.md">看图上手</a> ·
-  <a href="docs/guide.md#api">添加第三方模型</a> ·
-  <a href="docs/guide.md#context">上下文预设</a> ·
-  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new/choose">提问与反馈</a> ·
-  <a href="LICENSE">MIT 许可证</a> ·
+  <strong><a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">Windows&nbsp;x64</a></strong> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">离线体验</a> ·
+  <a href="docs/guide.md">图文指南</a> ·
   <a href="README.en.md">English</a>
 </p>
-
-<p align="center">
-  <strong><a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">下载 Windows x64 安装包</a></strong> ·
-  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">免安装离线体验</a> ·
-  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/tag/v2.3.3">v2.3.3 发布说明与校验值</a>
-</p>
-
-> **独立社区版 · 简体中文 · Windows x64**　当前通过 GitHub 手动安装，尚未在 Google Antigravity 市场上架。想先看看效果，可以下载离线体验包，解压后打开 `demo.html`，无需账号或密钥。
-
-日常改个小功能，可以直接用已有的 Gemini。遇到棘手的故障，可以让 Codex 分析原因、复核结果，让 DeepSeek 在收到委派后修改代码、运行测试。也可以让同一个模型兼任两个角色。
 
 <p align="center">
   <a href="docs/guide.md#switch"><img src="docs/images/profiles.png" width="600" alt="离线演示中已选 Codex + Go。上方显示思考模型和工作模型，下方可切换其他方案。"></a>
   <br><sub>「我的方案」离线演示 · 模型名称和可用状态均为示例</sub>
 </p>
+
+<p align="center">
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/tag/v2.3.3">v2.3.3 发布说明与校验值</a> ·
+  <a href="docs/guide.md#api">添加模型</a> ·
+  <a href="docs/guide.md#context">上下文预设</a> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new/choose">反馈</a> ·
+  <a href="LICENSE">MIT 许可证</a>
+</p>
+
+> **独立社区版 · 简体中文 · Windows x64**　当前通过 GitHub 手动安装，尚未在 Google Antigravity 市场上架。想先看看效果，可以下载离线体验包，解压后打开 `demo.html`，无需账号或密钥。
+
+日常改个小功能，可以直接用已有的 Gemini。遇到棘手的故障，可以让 Codex 分析原因、复核结果，让 DeepSeek 在收到委派后修改代码、运行测试。也可以让同一个模型兼任两个角色。
 
 ## 1. 怎么安装？
 

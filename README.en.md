@@ -1,36 +1,36 @@
 <p align="center">
-  <a href="docs/images/hajimi.jpg"><img src="plugin/assets/logo.svg" width="112" alt="Hajimi · Open the original picture"></a>
+  <a href="docs/images/hajimi.jpg"><img src="plugin/assets/logo.svg" width="60" alt="Hajimi · Open the original picture"></a>
 </p>
 
-<h1 align="center">哈gemin 编排器</h1>
+<h1 align="center">Hagemin Orchestrator<br><sub>哈gemin 编排器</sub></h1>
 
 <p align="center">
-  <strong>Hagemin Orchestrator · A community plugin for Google Antigravity</strong><br>
-  Save a planner, a worker and their context settings. Switch profiles when your task changes.
-</p>
-
-<p align="center">
-  <a href="README.md">简体中文</a> ·
-  <a href="docs/guide.md">Illustrated guide in Chinese</a> ·
-  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=01-help.yml">Get help</a> ·
-  <a href="SECURITY.md#english">Privacy</a> ·
-  <a href="LICENSE">MIT license</a>
+  <strong>Choose one model to plan and another to do the work.</strong><br>
+  Save model pairs and context settings as presets in this community plugin for Google Antigravity.
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">Download for Windows x64</a></strong> ·
+  <strong><a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-win-x64.zip">Windows&nbsp;x64</a></strong> ·
   <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/download/v2.3.3/Hagemin-Orchestrator-2.3.3-offline-demo.zip">Offline demo</a> ·
-  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/tag/v2.3.3">v2.3.3 release notes and checksums</a>
+  <a href="docs/guide.md">Guide (中文)</a> ·
+  <a href="README.md">简体中文</a>
 </p>
-
-> **Community release with a Simplified Chinese interface.** Installation is manual. This plugin has not yet been listed in the Antigravity Marketplace. To try the workflow without a login or API key, extract the offline demo and open `demo.html`.
-
-The **planner** breaks down a task and reviews the result. The **worker** edits files and runs tests when Antigravity delegates work. You can use the same model for both roles.
 
 <p align="center">
   <img src="docs/images/profiles.png" width="600" alt="Offline preview showing Codex as the planner, DeepSeek via OpenCode Go as the worker and a list of saved profiles.">
   <br><sub>Offline demonstration with simulated models and connection status.</sub>
 </p>
+
+<p align="center">
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/releases/tag/v2.3.3">Release notes &amp; checksums</a> ·
+  <a href="https://github.com/louieshadow1/Hagemin-Orchestrator/issues/new?template=01-help.yml">Get help</a> ·
+  <a href="SECURITY.md#english">Privacy</a> ·
+  <a href="LICENSE">MIT license</a>
+</p>
+
+> **Community release with a Simplified Chinese interface.** Installation is manual. This plugin has not yet been listed in the Antigravity Marketplace. To try the workflow without a login or API key, extract the offline demo and open `demo.html`.
+
+The **planner** breaks down a task and reviews the result. The **worker** edits files and runs tests when Antigravity delegates work. You can use the same model for both roles.
 
 ## 1. Installation and requirements
 
